@@ -24,17 +24,17 @@ Fabric Loom: 1.2.7
 > Task :configureLaunch
 
 > Task :runServer
-[34m[15:38:25][m [32m[main/INFO][m [36m(FabricLoader/GameProvider)[m [0mLoading Minecraft 1.19.4 with Fabric Loader 0.14.19
-[m[34m[15:38:25][m [32m[main/INFO][m [36m(FabricLoader)[m [0mLoading 5 mods:
+[34m[15:50:00][m [32m[main/INFO][m [36m(FabricLoader/GameProvider)[m [0mLoading Minecraft 1.19.4 with Fabric Loader 0.14.19
+[m[34m[15:50:01][m [32m[main/INFO][m [36m(FabricLoader)[m [0mLoading 5 mods:
 	- carpet 1.4.101+v230319
 	- carpet-addons-not-found 1.2.0
 	- fabricloader 0.14.19
 	- java 17
 	- minecraft 1.19.4
-[m[34m[15:38:26][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mSpongePowered MIXIN Subsystem Version=0.8.5 Source=file:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.12.4+mixin.0.8.5/e13b4069fe3555969811d4474f78576c707bbe1c/sponge-mixin-0.12.4+mixin.0.8.5.jar Service=Knot/Fabric Env=SERVER
-[m[34m[15:38:26][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mLoaded Fabric development mappings for mixin remapper!
-[m[34m[15:38:26][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mCompatibility level set to JAVA_17
-[m[34m[15:38:35][m [31m[main/ERROR][m [36m(Minecraft)[m [31mFailed to start the minecraft server
+[m[34m[15:50:01][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mSpongePowered MIXIN Subsystem Version=0.8.5 Source=file:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.12.4+mixin.0.8.5/e13b4069fe3555969811d4474f78576c707bbe1c/sponge-mixin-0.12.4+mixin.0.8.5.jar Service=Knot/Fabric Env=SERVER
+[m[34m[15:50:01][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mLoaded Fabric development mappings for mixin remapper!
+[m[34m[15:50:01][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mCompatibility level set to JAVA_17
+[m[34m[15:50:13][m [31m[main/ERROR][m [36m(Minecraft)[m [31mFailed to start the minecraft server
 [m java.lang.RuntimeException: Could not execute entrypoint stage 'server' due to errors, provided by 'carpet-addons-not-found'!
 	at net.fabricmc.loader.impl.entrypoint.EntrypointUtils.lambda$invoke0$0(EntrypointUtils.java:51) ~[fabric-loader-0.14.19.jar:?]
 	at net.fabricmc.loader.impl.util.ExceptionUtil.gatherExceptions(ExceptionUtil.java:33) ~[fabric-loader-0.14.19.jar:?]
@@ -56,5 +56,5 @@ Caused by: java.lang.NullPointerException: No language key provided for carpet-a
 	at net.fabricmc.loader.impl.entrypoint.EntrypointUtils.invoke0(EntrypointUtils.java:47) ~[fabric-loader-0.14.19.jar:?]
 	... 7 more
 
-BUILD SUCCESSFUL in 36s
+BUILD SUCCESSFUL in 48s
 6 actionable tasks: 6 executed
