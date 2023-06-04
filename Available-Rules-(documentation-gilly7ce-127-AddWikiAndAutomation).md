@@ -77,12 +77,13 @@ The `drop_as_items_on_explosion` option will allow end portal frames to drop as 
 * Categories: `FEATURE`, `EXPERIMENTAL`, `CARPET-ADDONS-NOT-FOUND`  
   
 ## movableSpawners
-Allows spawners to be moved.
-This requires the carpet movableBlockEntities rule to be enabled  
+Allows spawners to be moved.  
 * Type: `Boolean`  
 * Default value: `false`  
 * Allowed options: `true`, `false`  
 * Categories: `FEATURE`, `EXPERIMENTAL`, `CARPET-ADDONS-NOT-FOUND`  
+* Additional notes:  
+  * This requires the `movableBlockEntities` carpet rule to be enabled  
   
 ## netheriteAxeInstantMineWood
 A netherite axe with efficiency V combined with the haste II status effect will instant mine wood and nether wood type blocks.  
