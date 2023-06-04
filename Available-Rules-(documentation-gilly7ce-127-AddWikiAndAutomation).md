@@ -24,16 +24,16 @@ Fabric Loom: 1.2.7
 > Task :configureLaunch
 
 > Task :runServer
-[34m[09:45:27][m [32m[main/INFO][m [36m(FabricLoader/GameProvider)[m [0mLoading Minecraft 1.19.4 with Fabric Loader 0.14.19
-[m[34m[09:45:27][m [32m[main/INFO][m [36m(FabricLoader)[m [0mLoading 5 mods:
+[34m[09:51:15][m [32m[main/INFO][m [36m(FabricLoader/GameProvider)[m [0mLoading Minecraft 1.19.4 with Fabric Loader 0.14.19
+[m[34m[09:51:15][m [32m[main/INFO][m [36m(FabricLoader)[m [0mLoading 5 mods:
 	- carpet 1.4.101+v230319
 	- carpet-addons-not-found 1.2.0
 	- fabricloader 0.14.19
 	- java 17
 	- minecraft 1.19.4
-[m[34m[09:45:28][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mSpongePowered MIXIN Subsystem Version=0.8.5 Source=file:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.12.4+mixin.0.8.5/e13b4069fe3555969811d4474f78576c707bbe1c/sponge-mixin-0.12.4+mixin.0.8.5.jar Service=Knot/Fabric Env=SERVER
-[m[34m[09:45:28][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mLoaded Fabric development mappings for mixin remapper!
-[m[34m[09:45:28][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mCompatibility level set to JAVA_17
+[m[34m[09:51:15][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mSpongePowered MIXIN Subsystem Version=0.8.5 Source=file:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.12.4+mixin.0.8.5/e13b4069fe3555969811d4474f78576c707bbe1c/sponge-mixin-0.12.4+mixin.0.8.5.jar Service=Knot/Fabric Env=SERVER
+[m[34m[09:51:15][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mLoaded Fabric development mappings for mixin remapper!
+[m[34m[09:51:15][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mCompatibility level set to JAVA_17
 [m# Carpet Mod Settings
 ## allowSpawningOfflinePlayers
 Spawn offline players in online mode if online-mode player with specified name does not exist  
@@ -1007,4 +1007,5 @@ Players absorb XP instantly, without delay
 * Categories: `CREATIVE`  
   
 
-
+BUILD SUCCESSFUL in 42s
+6 actionable tasks: 6 executed
