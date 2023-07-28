@@ -1,3 +1,10 @@
+## alwaysPickFlowersFromPots
+Right-clicking on a flowerpot containing a flower will always put the flower into your inventory.  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `FEATURE`, `CARPET-ADDONS-NOT-FOUND`  
+  
 ## creativePlayerOneHitKill
 Allows players in Creative mode to kill entities in one hit. This only works on non-player entities  
 * Type: `Boolean`  
@@ -54,12 +61,26 @@ Dispensers can remove eyes of ender from full end portal frames. Any connecting 
 * Allowed options: `true`, `false`  
 * Categories: `FEATURE`, `EXPERIMENTAL`, `DISPENSER`, `CARPET-ADDONS-NOT-FOUND`  
   
+## dropAllXpOnPlayerDeath
+When a player dies, all of their XP will be dropped.  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `CARPET-ADDONS-NOT-FOUND`, `SURVIVAL`  
+  
 ## dropEyesOfEnderFromEndPortalFrame
 A full end portal frame will drop an eye of ender when right clicked by a player, turning into an empty end portal frame in the process. Any connecting end portals will break.  
 * Type: `Boolean`  
 * Default value: `false`  
 * Allowed options: `true`, `false`  
 * Categories: `FEATURE`, `EXPERIMENTAL`, `CARPET-ADDONS-NOT-FOUND`  
+  
+## endermenSpawnOnlyInTheEnd
+Disables endermen from spawning in the Overworld and Nether, only allowing them to spawn in the End.  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `FEATURE`, `SURVIVAL`, `CARPET-ADDONS-NOT-FOUND`  
   
 ## movableEmptyEndPortalFrames
 Allows empty end portal frames to be moved.
@@ -120,6 +141,13 @@ A netherite pickaxe with efficiency V combined with the haste II status effect w
 * Allowed options: `true`, `false`  
 * Categories: `SURVIVAL`, `CARPET-ADDONS-NOT-FOUND`  
   
+## passiveEndermen
+Endermen will not be provoked by the player when attacked or looked at. They will still be provoked by other mobs.  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `FEATURE`, `SURVIVAL`, `CARPET-ADDONS-NOT-FOUND`  
+  
 ## phantomsObeyHostileMobCap
 Phantoms will no longer spawn if the hostile mobcap is full. This is per player.  
 * Type: `Boolean`  
@@ -135,6 +163,13 @@ Amount of delay ticks to use a nether portal in spectator mode. Requires the `sp
 * Categories: `SPECTATOR`, `CARPET-ADDONS-NOT-FOUND`  
 * Additional notes:  
   * You must choose a value from 1 to 72000  
+  
+## replaceFlowersInPots
+Right clicking a flower pot with a flower will replace the flower that's in the pot with the one in the players hand  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `FEATURE`, `SURVIVAL`, `CARPET-ADDONS-NOT-FOUND`  
   
 ## replaceableFlowers
 Placing blocks on flowers will replace them like grass.  
@@ -156,6 +191,13 @@ Spectator players can go through nether portals, end portals and end gateways.
 * Default value: `false`  
 * Allowed options: `true`, `false`  
 * Categories: `SPECTATOR`, `CARPET-ADDONS-NOT-FOUND`  
+  
+## stonecuttersDoDamage
+When a stonecutter is powered by redstone, it will damage entities standing on top of it.  
+* Type: `Float`  
+* Default value: `0.0`  
+* Suggested options: `-1`, `0`, `1`, `2`  
+* Categories: `FEATURE`, `SURVIVAL`, `CARPET-ADDONS-NOT-FOUND`  
   
 ## xpBubbleColumnInteraction
 Bubble columns will push or pull XP orb entities like with other entities and items.  
