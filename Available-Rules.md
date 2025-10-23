@@ -153,16 +153,7 @@ Phantoms will no longer spawn if the hostile mobcap is full. This is per player.
 * Type: `Boolean`  
 * Default value: `false`  
 * Allowed options: `true`, `false`  
-* Categories: `FEATURE`, `CARPET-ADDONS-NOT-FOUND`  
-  
-## portalSpectatorDelay
-Amount of delay ticks to use a nether portal in spectator mode. Requires the `spectatorPlayersUsePortals` rule to be enabled.  
-* Type: `Integer`  
-* Default value: `1`  
-* Suggested options: `1`, `40`, `80`, `72000`  
-* Categories: `SPECTATOR`, `CARPET-ADDONS-NOT-FOUND`  
-* Additional notes:  
-  * You must choose a value from 1 to 72000  
+* Categories: `FEATURE`, `CARPET-ADDONS-NOT-FOUND`
   
 ## replaceFlowersInPots
 Right clicking a flower pot with a flower will replace the flower that's in the pot with the one in the players hand  
@@ -183,14 +174,7 @@ A spawn egg will spawn a mob with no AI.
 * Type: `Boolean`  
 * Default value: `false`  
 * Allowed options: `true`, `false`  
-* Categories: `FEATURE`, `CREATIVE`, `CARPET-ADDONS-NOT-FOUND`  
-  
-## spectatorPlayersUsePortals
-Spectator players can go through nether portals, end portals and end gateways.  
-* Type: `Boolean`  
-* Default value: `false`  
-* Allowed options: `true`, `false`  
-* Categories: `SPECTATOR`, `CARPET-ADDONS-NOT-FOUND`  
+* Categories: `FEATURE`, `CREATIVE`, `CARPET-ADDONS-NOT-FOUND`
   
 ## stonecuttersDoDamage
 When a stonecutter is powered by redstone, it will damage entities standing on top of it.  
