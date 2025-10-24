@@ -1,4 +1,3 @@
-## alwaysPickFlowersFromPots
 Right-clicking on a flowerpot containing a flower will always put the flower into your inventory.  
 * Type: `Boolean`  
 * Default value: `false`  
