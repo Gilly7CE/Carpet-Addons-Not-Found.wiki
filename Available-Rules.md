@@ -1,8 +1,17 @@
+# Carpet Mod Settings
+## alwaysPickFlowersFromPots
 Right-clicking on a flowerpot containing a flower will always put the flower into your inventory.  
 * Type: `Boolean`  
 * Default value: `false`  
 * Allowed options: `true`, `false`  
 * Categories: `FEATURE`, `CARPET-ADDONS-NOT-FOUND`  
+  
+## beeBreedingCooldown
+Sets the cooldown for breeding bees (in ticks).  
+* Type: `Integer`  
+* Default value: `6000`  
+* Suggested options: `0`, `600`, `1200`, `6000`, `12000`  
+* Categories: `FEATURE`, `SURVIVAL`, `CARPET-ADDONS-NOT-FOUND`  
   
 ## creativePlayerOneHitKill
 Allows players in Creative mode to kill entities in one hit. This only works on non-player entities  
@@ -10,6 +19,13 @@ Allows players in Creative mode to kill entities in one hit. This only works on 
 * Default value: `false`  
 * Allowed options: `true`, `false`  
 * Categories: `FEATURE`, `CREATIVE`, `CARPET-ADDONS-NOT-FOUND`  
+  
+## disableEndSpikeRegen
+Disables the regeneration of the end spike obsidian towers when the ender dragon is respawned.  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `FEATURE`, `CARPET-ADDONS-NOT-FOUND`  
   
 ## disableMobSpawningInEnd
 Disables mobs from spawning in the End.  
@@ -65,10 +81,10 @@ When a player dies, all of their XP will be dropped.
 * Type: `Boolean`  
 * Default value: `false`  
 * Allowed options: `true`, `false`  
-* Categories: `CARPET-ADDONS-NOT-FOUND`, `SURVIVAL`  
+* Categories: `SURVIVAL`, `CARPET-ADDONS-NOT-FOUND`  
   
 ## dropEyesOfEnderFromEndPortalFrame
-A full end portal frame will drop an eye of ender when right clicked by a player, turning into an empty end portal frame in the process. Any connecting end portals will break.  
+A full end portal frame will drop an eye of ender when right clicked by a player already holding an eye of ender, turning into an empty end portal frame in the process. Any connecting end portals will break.  
 * Type: `Boolean`  
 * Default value: `false`  
 * Allowed options: `true`, `false`  
@@ -97,6 +113,13 @@ Allows spawners to be moved.
 * Categories: `FEATURE`, `EXPERIMENTAL`, `CARPET-ADDONS-NOT-FOUND`  
 * Additional notes:  
   * This requires the `movableBlockEntities` carpet rule to be enabled  
+  
+## netherWater
+A charged creeper blowing up ice in the nether creates a water source.  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `FEATURE`, `EXPERIMENTAL`, `CARPET-ADDONS-NOT-FOUND`  
   
 ## netheriteAxeInstantMineWood
 A netherite axe with efficiency V combined with the haste II status effect will instant mine wood and nether wood type blocks.  
@@ -152,7 +175,7 @@ Phantoms will no longer spawn if the hostile mobcap is full. This is per player.
 * Type: `Boolean`  
 * Default value: `false`  
 * Allowed options: `true`, `false`  
-* Categories: `FEATURE`, `CARPET-ADDONS-NOT-FOUND`
+* Categories: `FEATURE`, `CARPET-ADDONS-NOT-FOUND`  
   
 ## replaceFlowersInPots
 Right clicking a flower pot with a flower will replace the flower that's in the pot with the one in the players hand  
@@ -160,6 +183,13 @@ Right clicking a flower pot with a flower will replace the flower that's in the 
 * Default value: `false`  
 * Allowed options: `true`, `false`  
 * Categories: `FEATURE`, `SURVIVAL`, `CARPET-ADDONS-NOT-FOUND`  
+  
+## replaceMyceliumWithGrass
+Bonemealing a grass block will replace adjacent mycelium blocks similar to how moss spreads to stone/deepslate when bonemealed.  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `FEATURE`, `EXPERIMENTAL`, `CARPET-ADDONS-NOT-FOUND`  
   
 ## replaceableFlowers
 Placing blocks on flowers will replace them like grass.  
@@ -173,14 +203,25 @@ A spawn egg will spawn a mob with no AI.
 * Type: `Boolean`  
 * Default value: `false`  
 * Allowed options: `true`, `false`  
-* Categories: `FEATURE`, `CREATIVE`, `CARPET-ADDONS-NOT-FOUND`
+* Categories: `FEATURE`, `CREATIVE`, `CARPET-ADDONS-NOT-FOUND`  
   
 ## stonecuttersDoDamage
 When a stonecutter is powered by redstone, it will damage entities standing on top of it.  
 * Type: `Float`  
 * Default value: `0.0`  
-* Suggested options: `-1`, `0`, `1`, `2`  
+* Suggested options: `-1.0`, `0.0`, `1.0`, `2.0`  
 * Categories: `FEATURE`, `SURVIVAL`, `CARPET-ADDONS-NOT-FOUND`  
+  
+## unobtainableBlocksDropAsItems
+Unobtainable blocks can be dropped as items when an end portal frame is blown up above it.  
+Requires the `movableEmptyEndPortalFrames` rule to be enabled with the `true` or `drop_as_items_on_explosion` options enabled.  
+List of blocks that can be dropped: [bedrock, spawner, reinforced deepslate, budding amethyst, summonable sculk shrieker, trial spawner, vault]  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `FEATURE`, `EXPERIMENTAL`, `CARPET-ADDONS-NOT-FOUND`  
+* Additional notes:  
+  * This requires the `movableEmptyEndPortalFrames` carpet rule to be enabled.  
   
 ## xpBubbleColumnInteraction
 Bubble columns will push or pull XP orb entities like with other entities and items.  
