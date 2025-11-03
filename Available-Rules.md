@@ -61,6 +61,13 @@ Phantoms will no longer spawn around a player that is in a mushroom fields biome
 * Allowed options: `true`, `false`  
 * Categories: `FEATURE`, `CARPET-ADDONS-NOT-FOUND`  
   
+## disableSpidersClimbingWalls
+Spiders will no longer attempt to climb walls  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `FEATURE`, `CARPET-ADDONS-NOT-FOUND`  
+  
 ## dispensersPlaceEyesOfEnder
 Dispensers can place eyes of ender into end portal frames.  
 * Type: `Boolean`  
@@ -175,6 +182,14 @@ Phantoms will no longer spawn if the hostile mobcap is full. This is per player.
 * Default value: `false`  
 * Allowed options: `true`, `false`  
 * Categories: `FEATURE`, `CARPET-ADDONS-NOT-FOUND`  
+  
+## placeSugarCaneWithoutWater
+Sugarcane can be placed on mudblocks without adjacent water sources.  
+Only usable in Minecraft 1.19+  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `FEATURE`, `SURVIVAL`, `CARPET-ADDONS-NOT-FOUND`  
   
 ## replaceFlowersInPots
 Right clicking a flower pot with a flower will replace the flower that's in the pot with the one in the players hand  
